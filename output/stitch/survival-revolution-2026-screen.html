@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SURVIVAL REVOLUTION 2026 - AI Seminar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#00ffff",
+              "secondary-fixed-dim": "#ffa6f3",
+              "on-error-container": "#ffa8a3",
+              "error-dim": "#d7383b",
+              "tertiary": "#f9f9f9",
+              "on-surface-variant": "#adaaaa",
+              "surface-container": "#1a1919",
+              "on-primary-container": "#005d5d",
+              "surface-container-high": "#201f1f",
+              "on-secondary-container": "#fff5f9",
+              "inverse-on-surface": "#565554",
+              "tertiary-fixed": "#ffffff",
+              "tertiary-dim": "#ebebeb",
+              "on-error": "#490006",
+              "outline-variant": "#494847",
+              "secondary-dim": "#ff51fa",
+              "surface-tint": "#c1fffe",
+              "error": "#ff716c",
+              "on-secondary": "#400040",
+              "on-tertiary-container": "#555757",
+              "secondary": "#ff51fa",
+              "surface-dim": "#0e0e0e",
+              "surface-container-low": "#131313",
+              "surface": "#0e0e0e",
+              "on-tertiary": "#5e5f60",
+              "tertiary-fixed-dim": "#f0f1f1",
+              "secondary-container": "#a900a9",
+              "on-secondary-fixed-variant": "#920091",
+              "primary-fixed-dim": "#00e6e6",
+              "inverse-surface": "#fcf8f8",
+              "on-primary": "#006767",
+              "on-tertiary-fixed": "#4f5051",
+              "on-surface": "#ffffff",
+              "on-tertiary-fixed-variant": "#6c6d6e",
+              "primary-fixed": "#00f5f5",
+              "secondary-fixed": "#ffbdf3",
+              "on-secondary-fixed": "#620061",
+              "surface-container-highest": "#262626",
+              "on-background": "#ffffff",
+              "primary-dim": "#00e6e6",
+              "tertiary-container": "#ebebeb",
+              "surface-variant": "#262626",
+              "surface-container-lowest": "#000000",
+              "error-container": "#9f0519",
+              "surface-bright": "#2c2c2c",
+              "on-primary-fixed": "#004343",
+              "outline": "#777575",
+              "inverse-primary": "#006a6a",
+              "on-primary-fixed-variant": "#006262",
+              "primary": "#c1fffe",
+              "background": "#0e0e0e"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .neon-glow-primary { text-shadow: 0 0 15px rgba(0, 255, 255, 0.6); }
+      .neon-glow-secondary { text-shadow: 0 0 15px rgba(255, 0, 255, 0.6); }
+      .glass-card { 
+        background: rgba(19, 19, 19, 0.6); 
+        backdrop-filter: blur(20px);
+        border-top: 1px solid rgba(193, 255, 254, 0.15);
+        border-left: 1px solid rgba(193, 255, 254, 0.15);
+      }
+      .brutalist-bg {
+        background-image: 
+          radial-gradient(circle at 20% 30%, rgba(0, 255, 255, 0.05) 0%, transparent 40%),
+          radial-gradient(circle at 80% 70%, rgba(255, 0, 255, 0.05) 0%, transparent 40%);
+      }
+      .text-outline {
+        -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+        color: transparent;
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-black/60 backdrop-blur-xl border-b border-white/10 shadow-[0_0_20px_rgba(0,255,255,0.1)]">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-black tracking-tighter text-white uppercase font-headline">
+                SURVIVAL REVOLUTION 2026
+            </div>
+<div class="hidden md:flex gap-8 font-headline tracking-tight text-sm uppercase font-bold">
+<a class="text-white/70 hover:text-white transition-colors" href="#about">About</a>
+<a class="text-white/70 hover:text-white transition-colors" href="#speakers">Speakers</a>
+<a class="text-white/70 hover:text-white transition-colors" href="#schedule">Schedule</a>
+<a class="text-white/70 hover:text-white transition-colors" href="#venue">Venue</a>
+</div>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-6 py-2 rounded font-bold text-sm tracking-widest uppercase hover:shadow-[0_0_15px_rgba(0,255,255,0.5)] transition-all active:scale-90">
+                Register Now
+            </button>
+</div>
+</nav>
+<main class="brutalist-bg pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex flex-col items-center justify-center overflow-hidden px-6">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full opacity-40 mix-blend-overlay bg-center bg-cover" data-alt="Futuristic AI digital network visualization" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCa4b9Cyv8kB3EYrBeLMkzcZiqEX-MOvqeLwf-ue-Gl-Wbu4Q9tOHTJf3Gx55HkMDsIfl8yXFzj6mHYctajieES1Ub4RWd5UJCdLR2iA-dbjfirRflXrhkwSjnrpenk8PHUTrjvdFMWMROQerwMEkuAncDdn2HCTa0Rf4B9XeOAJdpTOu6RDgp3JGYXK0cLO7kkNJqNyEW9BQCeEUnKL83Te8jN9LYX4xJXnApnx8JqgeUsqiuvvxTn6nsp1yiRVRZ6X0FoPnT8uoo')"></div>
+</div>
+<div class="relative z-10 max-w-5xl text-center space-y-8">
+<div class="inline-block bg-secondary-container/30 px-4 py-1 rounded-full text-secondary-dim font-bold tracking-widest text-xs uppercase mb-4 animate-pulse">
+                    URGENT: 2026 AI SURVIVAL PROTOCOL
+                </div>
+<h1 class="font-headline text-5xl md:text-8xl font-black leading-tight tracking-tighter italic">
+<span class="bg-clip-text text-transparent bg-gradient-to-r from-primary-container to-white neon-glow-primary uppercase">AIに書かせるか、</span><br/>
+<span class="bg-clip-text text-transparent bg-gradient-to-r from-secondary-dim to-white neon-glow-secondary uppercase">AIに取って代わられるか。</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant max-w-3xl mx-auto font-light tracking-wide">
+                    生き残るための「武器」としてのAIを手に入れる。
+                    次世代の生存戦略を今、ここから始める。
+                </p>
+<div class="flex flex-col md:flex-row gap-6 justify-center pt-8">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary text-xl font-extrabold px-12 py-5 rounded tracking-tighter hover:shadow-[0_0_30px_rgba(0,255,255,0.4)] transition-all transform hover:-translate-y-1">
+                        Register Now
+                    </button>
+<button class="border border-primary-container/30 text-primary-container text-xl font-bold px-12 py-5 rounded hover:bg-primary-container/10 transition-all">
+                        Learn More
+                    </button>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-50">
+<span class="text-[10px] tracking-[0.3em] uppercase">Scroll to survive</span>
+<div class="w-px h-12 bg-gradient-to-b from-primary-container to-transparent"></div>
+</div>
+</section>
+<!-- Value Proposition: Bento Grid -->
+<section class="py-24 px-6 max-w-7xl mx-auto" id="about">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="glass-card p-12 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-8 opacity-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-9xl">school</span>
+</div>
+<div class="relative z-10">
+<h3 class="font-headline text-primary-container text-3xl font-black mb-6 uppercase tracking-tight">For Beginners</h3>
+<p class="text-4xl font-bold text-white mb-8 leading-snug">Understand the Basics</p>
+<ul class="space-y-4 text-on-surface-variant font-medium">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+                                AIの基礎知識と最新トレンドの把握
+                            </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+                                日常業務で即戦力となるプロンプト術
+                            </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+                                非エンジニアのためのAI活用ロードマップ
+                            </li>
+</ul>
+</div>
+</div>
+<div class="bg-surface-container-high p-12 relative overflow-hidden group border-r-4 border-secondary">
+<div class="absolute top-0 right-0 p-8 opacity-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-9xl">terminal</span>
+</div>
+<div class="relative z-10">
+<h3 class="font-headline text-secondary text-3xl font-black mb-6 uppercase tracking-tight">For Pros</h3>
+<p class="text-4xl font-bold text-white mb-8 leading-snug">Master Advanced AI Development</p>
+<ul class="space-y-4 text-on-surface-variant font-medium">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary">flash_on</span>
+                                大規模言語モデルの実装とチューニング
+                            </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary">flash_on</span>
+                                自律型AIエージェントの構築手法
+                            </li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary">flash_on</span>
+                                2026年以降のAIエンジニア生存戦略
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Speakers -->
+<section class="py-24 bg-surface-container-low" id="speakers">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex items-end justify-between mb-16">
+<h2 class="font-headline text-6xl md:text-8xl font-black text-white uppercase leading-[0.8]">
+                        The <span class="text-outline">Masters</span>
+</h2>
+<div class="text-right pb-2">
+<p class="text-secondary font-bold tracking-widest text-sm uppercase">Industry Leaders</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Speaker 1 -->
+<div class="flex flex-col md:flex-row gap-8 items-center md:items-start group">
+<div class="w-full md:w-1/2 aspect-square relative overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 scale-110 group-hover:scale-100" data-alt="Professional portrait of Okunobu Masato in tech attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZ_SfM3GRkoyq2OPlpOT73tkON5wcoAgKcajUBMyeshhrVGrsQmgKA7_CSJjbIb5Uxrz1vdSRJuRTff_Tp2nBJuAxH3ETbCaWFxTkIrJ3-iSbyJvh2GmE5034iO56WJnFWFSnPNlm93eCBNE0ZrehmxCKEzjexhSvHTHVchPMxtSJfyXthYrTVUkuRUcPVkBrtrk-zvVUJX5fqXhSboUDAm_dxzjPQ01T6o-Zh8Ud4XT2xYdx-lteMSlltJ0AUk77zrnf4yddNCH8"/>
+<div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black to-transparent">
+<span class="text-primary-container font-headline font-bold text-sm tracking-widest">SPEAKER 01</span>
+</div>
+</div>
+<div class="flex-1 space-y-4 text-center md:text-left">
+<h3 class="text-4xl font-black text-white font-headline">Okunobu Masato</h3>
+<p class="text-primary-container font-bold text-sm tracking-wider">AI STRATEGIST / FOUNDER</p>
+<p class="text-on-surface-variant leading-relaxed">
+                                数多くの企業のAI導入を支援。実戦に即した「使えるAI」の権威として知られ、本セミナーではビジネス実装の極意を伝授。
+                            </p>
+</div>
+</div>
+<!-- Speaker 2 -->
+<div class="flex flex-col md:flex-row gap-8 items-center md:items-start group">
+<div class="w-full md:w-1/2 aspect-square relative overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 scale-110 group-hover:scale-100" data-alt="Professional portrait of Onishi Tomoji looking forward" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRzGA0b-Mcjw-2umHo8NvAplygSfy4Nm9MmoIB__QJCQN1OpEixxNTLY2S0Yjk8egiEQ9nzAo5-8RRBvbwrcBy6bw3Jo4eqnL6Lh6AnwWkIv1gx1e0hParh_sE-gbWxWfy_mR3Q8DqEtPZrQcvIW4kp0WGX6DcbfL7NRNvvW5Y14gab5gdRnjI2UyTK5zZO4DCUsB_ncIjS-ccc8acw5tfPQpLxSpkibFHW9JV8zm_wJhr9WWBEFLEh0ke4tlZmwZ29vIZxMJqlhw"/>
+<div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black to-transparent">
+<span class="text-secondary font-headline font-bold text-sm tracking-widest">SPEAKER 02</span>
+</div>
+</div>
+<div class="flex-1 space-y-4 text-center md:text-left">
+<h3 class="text-4xl font-black text-white font-headline">Onishi Tomoji</h3>
+<p class="text-secondary font-bold text-sm tracking-wider">TECH EVANGELIST / DEVELOPER</p>
+<p class="text-on-surface-variant leading-relaxed">
+                                AI開発の最前線で活躍するトップエンジニア。次世代の技術トレンドと、AIに選ばれるエンジニア像を鋭く解説。
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Schedule -->
+<section class="py-24 px-6 overflow-hidden" id="schedule">
+<div class="max-w-7xl mx-auto relative">
+<div class="absolute -left-20 top-0 text-[12rem] font-black text-white opacity-[0.02] select-none pointer-events-none uppercase italic">
+                    Schedule
+                </div>
+<div class="space-y-16 relative z-10">
+<div class="border-l-4 border-primary-container pl-8 py-4">
+<h2 class="text-5xl font-black uppercase tracking-tighter mb-4 italic">PART 1: <span class="text-primary-container">SEMINAR SESSION</span></h2>
+<p class="text-2xl text-on-surface font-light mb-6">AIの現在地と2026年への展望</p>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-surface-container p-6">
+<span class="text-primary-container font-headline font-bold">14:00 - 15:30</span>
+<h4 class="text-xl font-bold mt-2">AI Survival Keynote</h4>
+<p class="text-sm text-on-surface-variant mt-2">なぜ今、AIを武器にする必要があるのか。生存戦略の全体像を提示。</p>
+</div>
+<div class="bg-surface-container p-6">
+<span class="text-primary-container font-headline font-bold">15:45 - 17:15</span>
+<h4 class="text-xl font-bold mt-2">Deep Dive Workshops</h4>
+<p class="text-sm text-on-surface-variant mt-2">初心者・プロ別に分かれた実践的なAI活用メソッドを公開。</p>
+</div>
+</div>
+</div>
+<div class="border-l-4 border-secondary pl-8 py-4">
+<h2 class="text-5xl font-black uppercase tracking-tighter mb-4 italic">PART 2: <span class="text-secondary">NETWORKING PARTY</span></h2>
+<p class="text-2xl text-on-surface font-light mb-6">共創の場：未来のパートナーと出会う</p>
+<div class="grid md:grid-cols-1 gap-8">
+<div class="bg-surface-container p-6 relative group overflow-hidden">
+<div class="absolute inset-0 bg-secondary/5 translate-x-full group-hover:translate-x-0 transition-transform duration-700"></div>
+<div class="relative z-10">
+<span class="text-secondary font-headline font-bold">17:30 - 19:30</span>
+<h4 class="text-xl font-bold mt-2">Mix &amp; Mingle Session</h4>
+<p class="text-on-surface-variant mt-2">登壇者を交えた懇親会。ここでしか聞けない裏話や、新たなビジネスチャンスが生まれるコミュニティ体験。</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Venue Section -->
+<section class="py-24 bg-black" id="venue">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline text-5xl font-black mb-8 uppercase italic tracking-tighter">
+                        The <span class="text-primary-container">Venue</span>
+</h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container mt-1">location_on</span>
+<div>
+<h4 class="text-xl font-bold text-white">スクールノア KANDAI Me RISE 梅田校</h4>
+<p class="text-on-surface-variant font-light">〒530-0014 大阪府大阪市北区鶴野町1-5</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container mt-1">calendar_today</span>
+<div>
+<h4 class="text-xl font-bold text-white">2026.XX.XX (FRI)</h4>
+<p class="text-on-surface-variant font-light">OPEN 13:30 | START 14:00</p>
+</div>
+</div>
+<div class="pt-8 flex items-center gap-8">
+<div class="p-2 bg-white rounded">
+<img class="w-24 h-24" data-alt="Digital QR code for event registration" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARz85l4UF5L4cPsrE4HjShAeDFqsX2YrQkj4m4yIAK0ZeQF3gtza3ctQsGMv2oyG5vO83veId0JsbwCasEesaRWERJ9iHRMtLBshfrLM8047NNtDvuKMqfudBYshkAiBuq2iDDX_XOoELgEIi81xNKGZkBbWE7UL999w0DOtypVgPmNe5gK_R6iGcdD8uSlHMbovH_r3x1GJ8VQn7-TfkJPwZKmM1JUN7sH22IksogLbO5FET9rWXzan9ciNs_i0DRI9mixpPKN0g"/>
+</div>
+<p class="text-xs text-on-surface-variant max-w-[150px] uppercase font-bold tracking-widest leading-loose">
+                                Scan the QR code to lock in your survival spot.
+                            </p>
+</div>
+</div>
+</div>
+<div class="relative aspect-square md:aspect-video rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Map of Umeda Osaka area showing event location" data-location="Umeda, Osaka" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUuOAraVBof7kTseehecahILSuvpmvC5LjuqQZlXfCaaC_1D9QzBw4kXmxn_T6A4z1OGRmdMupwiz17Cn3GvMrX2dbk5V1yuXOdzHefurK-akvPzXG_pZ_Kxif-tQrxxIk6UxtuE7iLmLTTe9Dz2ppT-R1qFRhtiAmlHg-aAXdONwnSCVGHMQ3s10m-7Nuqku4NYHhoBmwixdnrl4ifMNMWbPL83X_JTl-B2ALzXRcxgGkxHzJq0zXgtt0n--l_-0x5f_jhb9GWLo"/>
+<div class="absolute inset-0 bg-primary-container/10 mix-blend-color"></div>
+<div class="absolute inset-0 ring-1 ring-inset ring-white/20"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0e0e0e] w-full py-12 border-t border-white/5 tonal-shift bg-[#131313]">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-8 max-w-7xl mx-auto gap-6 font-['Manrope'] text-xs tracking-widest uppercase">
+<div class="text-lg font-black text-white uppercase font-headline">
+                SURVIVAL REVOLUTION
+            </div>
+<div class="flex gap-8 text-white/40">
+<a class="hover:text-magenta-500 transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-magenta-500 transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-magenta-500 transition-colors" href="#">Contact</a>
+</div>
+<div class="flex gap-4">
+<a class="w-8 h-8 flex items-center justify-center border border-white/10 rounded-full hover:bg-white/5 transition-all opacity-80 hover:opacity-100" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+<a class="w-8 h-8 flex items-center justify-center border border-white/10 rounded-full hover:bg-white/5 transition-all opacity-80 hover:opacity-100" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+</div>
+<div class="text-white/40">
+                © 2026 SURVIVAL REVOLUTION. ALL RIGHTS RESERVED.
+            </div>
+</div>
+</footer>
+</body></html>

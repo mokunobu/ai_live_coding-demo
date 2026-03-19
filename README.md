@@ -47,3 +47,35 @@
 - デプロイ: Cloudflare または Vercel
 
 これは、常にフレームワークが必要だからではありません。今回のイベントでは、実務に近い印象を持たせつつ、価値の中心がすでに移動していることを明確に伝える必要があるためです。
+
+## 実装構成
+
+現在の実装は、フロントエンドのみの `Next.js` 構成です。
+
+- ルーティング: App Router
+- 出力形式: 静的エクスポート
+- デプロイ先想定: Cloudflare Pages
+
+## ローカル起動
+
+```bash
+npm install
+npm run dev
+```
+
+本番ビルド:
+
+```bash
+npm run build
+```
+
+静的ファイルは `out/` に出力されます。
+
+## Cloudflare Pages 設定
+
+Cloudflare Pages では、次の設定を使えばデプロイできます。
+
+- Build command: `npm run build`
+- Build output directory: `out`
+
+GitHub 連携やデプロイ設定は、Cloudflare 側で接続して使う想定です。
