@@ -37,6 +37,8 @@ const seminarCards = [
 ];
 
 export default function Home() {
+  const liveSiteUrl = "https://ai-live-coding-demo.pages.dev/";
+
   return (
     <main className="page-shell">
       <header className="topbar">
@@ -51,6 +53,17 @@ export default function Home() {
           Register Now
         </a>
       </header>
+
+      <div className="floating-qr" aria-label="Live site QR code">
+        <div className="floating-qr-label">Live Site</div>
+        <img
+          alt="QR code for ai-live-coding-demo.pages.dev"
+          src={`https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(liveSiteUrl)}`}
+        />
+        <a href={liveSiteUrl} target="_blank" rel="noreferrer">
+          ai-live-coding-demo.pages.dev
+        </a>
+      </div>
 
       <section className="hero">
         <div className="hero-bg" />
