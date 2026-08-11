@@ -79,3 +79,8 @@ Cloudflare Pages では、次の設定を使えばデプロイできます。
 - Build output directory: `out`
 
 GitHub 連携やデプロイ設定は、Cloudflare 側で接続して使う想定です。
+
+## リソース集約ハブ
+
+本リポジトリで使った情報・外部依存・説明資料の集約は  
+[`docs/AI_LIVE_CODING_RESOURCE_HUB.md`](./docs/AI_LIVE_CODING_RESOURCE_HUB.md) を参照してください。

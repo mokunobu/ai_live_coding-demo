@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background font-body text-on-background;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+.glitch-text {
+  text-shadow: 2px 0 #00ffff, -2px 0 #ff51fa;
+}
+
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(72, 72, 72, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(72, 72, 72, 0.1) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.discard-hero {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+}
+
+.discard-hero__target {
+  display: inline-block;
+  cursor: grab;
+  text-shadow: 0 0 12px rgba(255, 81, 250, 0.5);
+  transition: transform 120ms ease, opacity 180ms ease;
+  touch-action: none;
+  user-select: none;
+}
+
+.discard-hero__target:active {
+  cursor: grabbing;
+}

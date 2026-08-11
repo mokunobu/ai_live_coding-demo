@@ -1,0 +1,32 @@
+# SURVIVAL REVOLUTION 2026
+
+> Japanese landing page for an IT event about AI, career change, and practical learning paths.
+
+## Canonical URL
+https://ai-live-coding-test.pages.dev
+
+## Recommended Source
+- Markdown summary: https://ai-live-coding-test.pages.dev/event.md
+
+## Event Summary
+- Theme: AIに書かせるか、AIに取って代わられるか。
+- Audience: IT初心者、実務者、AI時代の学び直しが必要な人
+- Purpose: AI時代の仕事・学習・業界変化を短時間で整理する
+
+## Key Topics
+- Web foundation in the AI era
+- AI impact on EC and platform development
+- Skills that remain valuable even as automation advances
+- Networking for learners and working professionals
+
+## Speakers
+- 奥信 将人 / Okunobu Masato
+- 大西 智持 / Onishi Tomoji
+
+## Event Logistics
+- Date: 2026.04.05 SUN
+- Venue: スクールノア KANDAI Me RISE 梅田校
+- Address: 〒530-0014 大阪府大阪市北区鶴野町1-5
+
+## Registration
+- https://forms.gle/

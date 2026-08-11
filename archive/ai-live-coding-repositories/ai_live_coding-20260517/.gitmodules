@@ -1,0 +1,3 @@
+[submodule "companion-core"]
+	path = companion-core
+	url = git@github.com:mokunobu/companion-core-vault.git

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SURVIVAL REVOLUTION 2026</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700;900&amp;family=Plus+Jakarta+Sans:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-dim": "#ff51fa",
+                    "secondary-fixed": "#ffbdf3",
+                    "on-background": "#ffffff",
+                    "primary-fixed": "#00f5f5",
+                    "on-primary-fixed-variant": "#006262",
+                    "surface-container": "#191919",
+                    "on-secondary": "#400040",
+                    "on-tertiary-container": "#ffffff",
+                    "surface-container-low": "#131313",
+                    "error": "#ff716c",
+                    "primary-dim": "#00e6e6",
+                    "on-primary": "#006767",
+                    "surface-variant": "#262626",
+                    "secondary": "#ff51fa",
+                    "on-secondary-fixed": "#620061",
+                    "on-tertiary-fixed-variant": "#002e94",
+                    "surface-container-lowest": "#000000",
+                    "on-secondary-container": "#fff5f9",
+                    "on-error-container": "#ffa8a3",
+                    "inverse-on-surface": "#555555",
+                    "on-tertiary-fixed": "#001248",
+                    "surface": "#0e0e0e",
+                    "tertiary-fixed": "#98adff",
+                    "tertiary-fixed-dim": "#849eff",
+                    "outline": "#757575",
+                    "surface-container-high": "#1f1f1f",
+                    "background": "#0e0e0e",
+                    "on-tertiary": "#00195b",
+                    "primary": "#c1fffe",
+                    "error-dim": "#d7383b",
+                    "primary-container": "#00ffff",
+                    "surface-container-highest": "#262626",
+                    "inverse-primary": "#006a6a",
+                    "surface-tint": "#c1fffe",
+                    "primary-fixed-dim": "#00e6e6",
+                    "outline-variant": "#484848",
+                    "on-primary-container": "#005d5d",
+                    "on-surface-variant": "#ababab",
+                    "tertiary-dim": "#3367ff",
+                    "secondary-container": "#a900a9",
+                    "on-secondary-fixed-variant": "#920091",
+                    "inverse-surface": "#f9f9f9",
+                    "secondary-fixed-dim": "#ffa6f3",
+                    "error-container": "#9f0519",
+                    "on-primary-fixed": "#004343",
+                    "on-error": "#490006",
+                    "on-surface": "#ffffff",
+                    "surface-bright": "#2c2c2c",
+                    "tertiary-container": "#1858f6",
+                    "surface-dim": "#0e0e0e",
+                    "tertiary": "#7c98ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk", "sans-serif"],
+                    "body": ["Plus Jakarta Sans", "sans-serif"],
+                    "label": ["Space Grotesk", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glitch-text {
+            text-shadow: 2px 0 #00ffff, -2px 0 #ff51fa;
+        }
+        .bg-grid {
+            background-image: linear-gradient(rgba(72, 72, 72, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(72, 72, 72, 0.1) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary">
+<!-- Sidebar Navigation Shell -->
+<aside class="hidden lg:flex flex-col h-screen fixed left-0 top-0 w-64 border-r border-[#484848]/15 bg-[#0e0e0e] z-50">
+<div class="p-8">
+<div class="flex items-center gap-3 mb-1">
+<div class="w-8 h-8 bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-xl" style="font-variation-settings: 'FILL' 1;">terminal</span>
+</div>
+<span class="text-[#00FFFF] font-bold font-headline tracking-widest text-lg">生存革命</span>
+</div>
+<p class="text-[#757575] text-[10px] font-headline tracking-[0.3em]">2026.04.05 SUN</p>
+</div>
+<nav class="flex-1 px-4 mt-8 space-y-2">
+<a class="flex items-center gap-4 px-4 py-3 bg-[#262626] text-[#00FFFF] border-r-4 border-[#00FFFF] font-headline text-sm tracking-widest transition-all" href="#">
+<span class="material-symbols-outlined">terminal</span>
+<span>ホーム</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#757575] hover:bg-[#131313] hover:text-[#c1fffe] font-headline text-sm tracking-widest transition-all" href="#schedule">
+<span class="material-symbols-outlined">event_note</span>
+<span>プログラム</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#757575] hover:bg-[#131313] hover:text-[#c1fffe] font-headline text-sm tracking-widest transition-all" href="#speakers">
+<span class="material-symbols-outlined">memory</span>
+<span>スピーカー</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#757575] hover:bg-[#131313] hover:text-[#c1fffe] font-headline text-sm tracking-widest transition-all" href="#register">
+<span class="material-symbols-outlined">key</span>
+<span>登録</span>
+</a>
+</nav>
+<div class="p-8 border-t border-[#484848]/15">
+<a class="flex items-center gap-3 text-[#757575] text-xs font-headline hover:text-secondary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">gavel</span>
+<span>法的事項</span>
+</a>
+</div>
+</aside>
+<main class="lg:ml-64 min-h-screen bg-grid relative overflow-x-hidden">
+<!-- Top Navigation Shell -->
+<header class="docked full-width top-0 sticky z-40 bg-[#0e0e0e]/60 backdrop-blur-xl no-line-rule tonal-shift">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-[1920px] mx-auto">
+<div class="text-2xl font-black tracking-tighter text-[#00FFFF] dark:text-[#c1fffe] drop-shadow-[0_0_8px_rgba(0,255,255,0.8)] font-['Space_Grotesk'] uppercase">
+                    SURVIVAL REVOLUTION 2026
+                </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#ff51fa] font-bold border-b-2 border-[#ff51fa] pb-1 font-['Space_Grotesk'] uppercase tracking-tighter text-sm" href="#mission">ミッション</a>
+<a class="text-[#c1fffe] opacity-70 hover:opacity-100 transition-opacity font-['Space_Grotesk'] uppercase tracking-tighter text-sm hover:text-[#ff51fa] hover:drop-shadow-[0_0_5px_#ff51fa]" href="#schedule">日程</a>
+<a class="text-[#c1fffe] opacity-70 hover:opacity-100 transition-opacity font-['Space_Grotesk'] uppercase tracking-tighter text-sm hover:text-[#ff51fa] hover:drop-shadow-[0_0_5px_#ff51fa]" href="#venue">会場</a>
+<a class="text-[#c1fffe] opacity-70 hover:opacity-100 transition-opacity font-['Space_Grotesk'] uppercase tracking-tighter text-sm hover:text-[#ff51fa] hover:drop-shadow-[0_0_5px_#ff51fa]" href="#access">アクセス</a>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all active:scale-95 duration-200">参加登録</button>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex flex-col items-center justify-center px-6 overflow-hidden" id="mission">
+<div class="absolute inset-0 z-0 opacity-20" data-alt="abstract neural network visualization with glowing cyan nodes and intricate circuit lines on a pitch black background">
+<div class="w-full h-full bg-[url('https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&amp;fit=crop&amp;q=80&amp;w=2000')] bg-cover bg-center mix-blend-screen"></div>
+</div>
+<div class="relative z-10 text-center max-w-5xl">
+<div class="inline-block bg-secondary-container text-on-secondary-container px-4 py-1 mb-8 font-headline text-xs tracking-[0.5em] font-bold">
+                    URGENT ADVISORY // 2026.04.05 SUN
+                </div>
+<h1 class="text-6xl md:text-9xl font-black font-headline tracking-tighter mb-6 relative">
+<span class="block text-primary leading-[0.8] mb-4">SURVIVAL</span>
+<span class="block text-white leading-[0.8] drop-shadow-[0_0_15px_rgba(255,81,250,0.5)]">REVOLUTION</span>
+</h1>
+<div class="glitch-text text-2xl md:text-4xl font-black mb-12 tracking-tight">
+                    AIに書かせるか、AIに取って代わられるか。
+                </div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto">
+<div class="bg-surface-container-high p-6 border-l-4 border-primary">
+<div class="text-[10px] text-primary font-headline uppercase tracking-widest mb-2">Category</div>
+<div class="text-lg font-bold">CRITICAL SEMINAR</div>
+</div>
+<div class="bg-surface-container-high p-6 border-l-4 border-secondary">
+<div class="text-[10px] text-secondary font-headline uppercase tracking-widest mb-2">Aftermath</div>
+<div class="text-lg font-bold">NETWORKING PARTY</div>
+</div>
+</div>
+<div class="mt-16">
+<a class="inline-flex items-center gap-4 bg-primary-container text-on-primary-container px-12 py-5 font-black text-xl tracking-tighter hover:bg-secondary hover:text-white transition-all group" href="#register">
+<span>イベントに参加する</span>
+<span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">bolt</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Highlights Grid (Bento Style) -->
+<section class="py-24 px-6 md:px-12 bg-surface-container-lowest">
+<div class="max-w-[1440px] mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<h2 class="text-5xl font-black font-headline tracking-tighter uppercase">Mission <span class="text-secondary">Directives</span></h2>
+<div class="text-outline text-sm font-headline tracking-widest">PROTOCOL VERSION 1.0.42</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-2">
+<div class="md:col-span-2 bg-surface-container-high p-8 aspect-video md:aspect-auto flex flex-col justify-end border-t border-primary/20">
+<span class="text-primary font-black text-4xl mb-4 font-headline">01</span>
+<h3 class="text-2xl font-bold mb-2">WEB FOUNDATION</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">次世代のウェブ基盤構築。AI共生時代のアーキテクチャ設計を最優先事項として定義します。</p>
+</div>
+<div class="bg-surface-container p-8 border-t border-secondary/20">
+<span class="text-secondary font-black text-4xl mb-4 font-headline">02</span>
+<h3 class="text-xl font-bold mb-2">EC CONSTRUCTION</h3>
+<p class="text-on-surface-variant text-xs">自律型コマースシステムの構築。購買体験のAI化を加速させる実装戦略。</p>
+</div>
+<div class="bg-surface-container p-8 border-t border-tertiary/20">
+<span class="text-tertiary font-black text-4xl mb-4 font-headline">03</span>
+<h3 class="text-xl font-bold mb-2">PLATFORM DEV</h3>
+<p class="text-on-surface-variant text-xs">分散型プラットフォームの開発。中央集権からの脱却とAIによる自動統治。</p>
+</div>
+<div class="md:col-span-4 bg-surface-container-highest p-12 relative overflow-hidden flex flex-col md:flex-row items-center gap-12">
+<div class="absolute top-0 right-0 p-4">
+<span class="text-primary/20 font-headline text-9xl font-black select-none">DATA</span>
+</div>
+<div class="relative z-10">
+<span class="text-white font-black text-4xl mb-4 font-headline">04</span>
+<h3 class="text-3xl font-bold mb-4">SYSTEM DEV</h3>
+<p class="text-on-surface-variant max-w-xl">高度なシステム統合。既存のレガシーシステムをAIによって再定義し、生存に必要な機動力、拡張性を確保する究極のソリューション提供。</p>
+</div>
+<div class="relative z-10 w-full md:w-64 h-32 bg-primary/10 border border-primary/20 flex items-center justify-center overflow-hidden">
+<div class="text-xs font-headline text-primary p-4 animate-pulse">SYSTEM STATUS: OPTIMIZING...</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Speaker Profiles -->
+<section class="py-32 px-6 md:px-12 bg-background" id="speakers">
+<div class="max-w-[1440px] mx-auto">
+<div class="mb-20 text-center">
+<h2 class="text-5xl md:text-7xl font-black font-headline tracking-tighter mb-4">KEYNOTE <span class="text-primary">ARCHITECTS</span></h2>
+<div class="w-24 h-1 bg-secondary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Speaker 1 -->
+<div class="group relative bg-surface-container-low p-8 border-b-4 border-primary transition-all hover:bg-surface-container-high">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="w-32 h-32 bg-primary/20 flex-shrink-0 relative">
+<div class="absolute inset-0 flex items-center justify-center opacity-50" data-alt="abstract digital cube geometric pattern with glowing cyan edges and technological micro-detail texture">
+<span class="material-symbols-outlined text-5xl text-primary">deployed_code</span>
+</div>
+<div class="absolute top-0 right-0 bg-primary text-on-primary p-1">
+<span class="text-[8px] font-headline font-bold">ID: OKU-2026</span>
+</div>
+</div>
+<div class="flex-1">
+<h3 class="text-3xl font-black mb-2 font-headline uppercase tracking-tight">奥信 将人 <span class="text-sm font-normal block text-primary mt-1">Okunobu Masato</span></h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                                    ITコンサルタントとしての豊富な経験から導き出される、AI時代のビジネスサバイバル戦略。技術の表面的な理解ではなく、本質的な価値創造のプロセスを説く。
+                                </p>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-surface-variant text-primary text-[10px] font-headline uppercase">Consul</span>
+<span class="px-3 py-1 bg-surface-variant text-primary text-[10px] font-headline uppercase">AI Strategy</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Speaker 2 -->
+<div class="group relative bg-surface-container-low p-8 border-b-4 border-secondary transition-all hover:bg-surface-container-high">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="w-32 h-32 bg-secondary/20 flex-shrink-0 relative">
+<div class="absolute inset-0 flex items-center justify-center opacity-50" data-alt="vibrant pink digital core graphic with glowing fiber optic data streams and complex hexagonal mesh patterns">
+<span class="material-symbols-outlined text-5xl text-secondary">memory</span>
+</div>
+<div class="absolute top-0 right-0 bg-secondary text-white p-1">
+<span class="text-[8px] font-headline font-bold">ID: ONI-2026</span>
+</div>
+</div>
+<div class="flex-1">
+<h3 class="text-3xl font-black mb-2 font-headline uppercase tracking-tight">大西 智持 <span class="text-sm font-normal block text-secondary mt-1">Onishi Tomoji</span></h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                                    エンジニアの視点から捉えたAIの実装と未来予測。コーディングの自動化が進む中で、人間にしかできない設計と思考の領域を定義し、実践的なサバイバル術を伝授する。
+                                </p>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-surface-variant text-secondary text-[10px] font-headline uppercase">Engineer</span>
+<span class="px-3 py-1 bg-surface-variant text-secondary text-[10px] font-headline uppercase">Development</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Schedule -->
+<section class="py-24 px-6 md:px-12 bg-surface-container-lowest relative overflow-hidden" id="schedule">
+<div class="max-w-4xl mx-auto relative z-10">
+<h2 class="text-4xl font-black font-headline tracking-tighter mb-16 text-center">EVENT <span class="text-primary">TIMELINE</span></h2>
+<div class="space-y-4">
+<div class="grid grid-cols-1 md:grid-cols-[140px_1fr] items-center gap-6 p-6 bg-surface-container-high border-r-4 border-primary">
+<div class="text-2xl font-black font-headline text-primary">15:00 - 17:00</div>
+<div>
+<div class="text-xs text-primary font-headline tracking-widest mb-1">PART 1</div>
+<h4 class="text-xl font-bold">CRITICAL SEMINAR</h4>
+<p class="text-on-surface-variant text-sm">「AIに書かせるか、AIに取って代わられるか。」本質を突く集中講義。</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-[140px_1fr] items-center gap-6 p-6 bg-surface-container-high border-r-4 border-secondary">
+<div class="text-2xl font-black font-headline text-secondary">17:00 - 19:00</div>
+<div>
+<div class="text-xs text-secondary font-headline tracking-widest mb-1">PART 2</div>
+<h4 class="text-xl font-bold">NETWORKING PARTY</h4>
+<p class="text-on-surface-variant text-sm">情報交換と新たな共生関係の構築。参加者同士のディープな交流。</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Venue & CTA -->
+<section class="py-32 px-6 md:px-12 bg-background" id="venue">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-5xl font-black font-headline tracking-tighter mb-8">COMMAND <span class="text-primary">CENTER</span></h2>
+<div class="space-y-6">
+<div>
+<h3 class="text-secondary font-bold text-lg mb-2">VENUE</h3>
+<p class="text-2xl font-black mb-1">スクールノア KANDAI Me RISE 梅田校</p>
+<p class="text-on-surface-variant">〒530-0014 大阪府大阪市北区鶴野町1-5</p>
+</div>
+<div class="pt-8">
+<div class="w-full h-64 bg-surface-container overflow-hidden grayscale border border-outline-variant/30" data-location="Osaka, Japan" style="">
+<div class="w-full h-full bg-[url('https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&amp;fit=crop&amp;q=80&amp;w=1000')] bg-cover bg-center"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-highest p-12 relative" id="register">
+<div class="absolute top-0 left-0 w-2 h-2 bg-primary"></div>
+<div class="absolute top-0 right-0 w-2 h-2 bg-primary"></div>
+<div class="absolute bottom-0 left-0 w-2 h-2 bg-primary"></div>
+<div class="absolute bottom-0 right-0 w-2 h-2 bg-primary"></div>
+<h3 class="text-3xl font-black font-headline tracking-tighter mb-8 text-center uppercase">Join the <span class="text-primary">Resistance</span></h3>
+<form class="space-y-6">
+<div>
+<label class="block text-[10px] font-headline text-primary tracking-widest mb-2 uppercase">Full Name</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b-2 border-outline-variant focus:border-primary focus:ring-0 text-white placeholder:text-outline-variant" placeholder="NAME / ID" type="text"/>
+</div>
+<div>
+<label class="block text-[10px] font-headline text-primary tracking-widest mb-2 uppercase">Email Address</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b-2 border-outline-variant focus:border-primary focus:ring-0 text-white placeholder:text-outline-variant" placeholder="SECURE_CHANNEL@MAIL.COM" type="email"/>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container py-5 font-black text-xl tracking-tighter hover:bg-secondary hover:text-white transition-all shadow-[0_0_20px_rgba(0,255,255,0.3)]" type="submit">
+                            イベントに参加する
+                        </button>
+</form>
+<p class="mt-8 text-[10px] text-center text-outline leading-loose">
+                        By registering, you acknowledge that your biological signature will be cross-referenced with the Survival Protocol 2026 guidelines. AI-assisted participation is strictly monitored.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-[#484848]/10 py-12 px-12">
+<div class="max-w-[1920px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-[#ff51fa] font-bold font-['Space_Grotesk'] text-xs tracking-[0.2em] uppercase">
+                    © 2026 SURVIVAL REVOLUTION. ALL RIGHTS RESERVED.
+                </div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-[#484848] text-xs font-['Space_Grotesk'] tracking-[0.2em] hover:text-[#c1fffe] transition-colors uppercase" href="#">プライバシーポリシー</a>
+<a class="text-[#484848] text-xs font-['Space_Grotesk'] tracking-[0.2em] hover:text-[#c1fffe] transition-colors uppercase" href="#">利用規約</a>
+<a class="text-[#484848] text-xs font-['Space_Grotesk'] tracking-[0.2em] hover:text-[#c1fffe] transition-colors uppercase" href="#">お問い合わせ</a>
+<span class="text-[#00FFFF] text-xs font-['Space_Grotesk'] tracking-[0.2em]">2026.04.05 SUN</span>
+</div>
+</div>
+</footer>
+</main>
+<!-- Navigation Shell Placeholder for Mobile (Bottom Bar) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-[#0e0e0e]/90 backdrop-blur-md flex justify-around items-center py-3 z-50 border-t border-outline-variant/20">
+<a class="flex flex-col items-center gap-1 text-[#00FFFF]" href="#">
+<span class="material-symbols-outlined">terminal</span>
+<span class="text-[10px] font-headline uppercase">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#schedule">
+<span class="material-symbols-outlined">event_note</span>
+<span class="text-[10px] font-headline uppercase">Prog</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#speakers">
+<span class="material-symbols-outlined">memory</span>
+<span class="text-[10px] font-headline uppercase">Spkr</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#register">
+<span class="material-symbols-outlined">key</span>
+<span class="text-[10px] font-headline uppercase">Reg</span>
+</a>
+</nav>
+</body></html>

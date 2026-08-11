@@ -1,0 +1,33 @@
+{
+  "name": "ai_live_coding-test",
+  "version": "1.0.0",
+  "description": "Stitch generated landing page published as a Next.js static site.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mokunobu/ai_live_coding-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mokunobu/ai_live_coding-test/issues"
+  },
+  "homepage": "https://github.com/mokunobu/ai_live_coding-test#readme",
+  "dependencies": {
+    "next": "^16.2.2",
+    "qrcode": "^1.5.4",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "playwright": "^1.59.1",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^3.4.19"
+  }
+}

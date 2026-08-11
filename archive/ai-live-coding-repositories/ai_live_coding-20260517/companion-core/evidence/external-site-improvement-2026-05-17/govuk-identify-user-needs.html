@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en" class="govuk-template">
+  <head>
+    <meta charset="utf-8">
+    <title>Identify user needs - Content and publishing guidance - GOV.UK</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#1d70b8">
+
+    <script src="/assets/application.js" type="module"></script>
+
+  <link rel="stylesheet" href="/assets/styles.css">
+
+
+  <meta property="og:title" content="Identify user needs">
+<meta property="og:description" name="description" content="Figure out what your users need from your content, and learn how to write user stories and acceptance criteria.">
+  <meta name="google-site-verification" content="T789KqsmfvlTlaW2rvm5QJQBRYYL8yePTZWMJxMhIfo">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="govuk:rendering-app" content="govuk-content-publishing-guidance">
+
+<link rel="icon" href="/assets/images/favicon.ico" sizes="any"><link rel="mask-icon" href="/assets/images/govuk-icon-mask.svg" color="#1d70b8"><link rel="apple-touch-icon" href="/assets/images/govuk-icon-180.png">
+    <meta property="og:image" content="/assets/images/govuk-opengraph-image.png">
+  </head>
+  <body class="govuk-template__body">
+    <script>document.body.className += ' js-enabled' + ('noModule' in HTMLScriptElement.prototype ? ' govuk-frontend-supported' : '');</script>
+  <div data-module="page-view-tracker"></div>
+
+
+  <div class="govuk-cookie-banner" data-nosnippet="" role="region" aria-label="Cookies on GOV.UK content and publishing guidance" hidden="" data-module="govuk-cookie-banner" data-cookie-category="analytics">
+  <div class="govuk-cookie-banner__message app-width-container js-cookie-banner-message govuk-width-container">
+
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+        <h2 class="govuk-cookie-banner__heading govuk-heading-m">
+          Cookies on GOV.UK content and publishing guidance
+        </h2>
+        <div class="govuk-cookie-banner__content">
+          <p class="govuk-body">We’d like to use analytics cookies so we can understand how you use the GOV.UK content and publishing guidance and make improvements.</p>
+                <p class="govuk-body">We also use essential cookies to remember if you’ve accepted analytics cookies.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="govuk-button-group">
+      <button type="button" class="govuk-button js-cookie-banner-accept" data-module="govuk-button">
+        Accept analytics cookies
+      </button>
+      <button type="button" class="govuk-button js-cookie-banner-reject" data-module="govuk-button">
+        Reject analytics cookies
+      </button>
+      <a class="govuk-link" href="/cookies/">View cookies</a>
+    </div>
+
+  </div>
+  <div class="govuk-cookie-banner__message js-cookie-banner-confirmation-accept app-width-container govuk-width-container" role="alert" hidden="">
+
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+        <div class="govuk-cookie-banner__content">
+          <p class="govuk-body">You’ve accepted analytics cookies. You can <a class="govuk-link" href="/cookies/">change your cookie settings</a> at any time.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="govuk-button-group">
+      <button type="button" class="govuk-button js-cookie-banner-hide js-cookie-banner-hide--accept" data-module="govuk-button">
+        Hide cookie message
+      </button>
+    </div>
+
+  </div>
+  <div class="govuk-cookie-banner__message js-cookie-banner-confirmation-reject app-width-container govuk-width-container" role="alert" hidden="">
+
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+        <div class="govuk-cookie-banner__content">
+          <p class="govuk-body">You’ve rejected analytics cookies. You can <a class="govuk-link" href="/cookies/">change your cookie settings</a> at any time.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="govuk-button-group">
+      <button type="button" class="govuk-button js-cookie-banner-hide js-cookie-banner-hide--reject" data-module="govuk-button">
+        Hide cookie message
+      </button>
+    </div>
+
+  </div>
+</div>
+
+
+        <a href="#main-content" class="govuk-skip-link" data-module="govuk-skip-link">Skip to main content</a>
+
+
+    
+
+        <header class="govuk-template__header">
+            <div data-module="search-tracker">
+      <div class="govuk-header app-header govuk-header--full-width-border" role="banner" data-module="govuk-header">
+  <div class="govuk-header__container govuk-width-container app-header__container">
+    <div class="govuk-header__logo app-header__logo">
+      <a href="/" class="govuk-header__homepage-link">
+          <svg focusable="false" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 324 60" height="30" width="162" fill="currentcolor" class="govuk-header__logotype" aria-label="GOV.UK"><title>GOV.UK</title>    <g>
+                  <circle cx="20" cy="17.6" r="3.7"></circle>
+                  <circle cx="10.2" cy="23.5" r="3.7"></circle>
+                  <circle cx="3.7" cy="33.2" r="3.7"></circle>
+                  <circle cx="31.7" cy="30.6" r="3.7"></circle>
+                  <circle cx="43.3" cy="17.6" r="3.7"></circle>
+                  <circle cx="53.2" cy="23.5" r="3.7"></circle>
+                  <circle cx="59.7" cy="33.2" r="3.7"></circle>
+                  <circle cx="31.7" cy="30.6" r="3.7"></circle>
+                  <path d="M33.1,9.8c.2-.1.3-.3.5-.5l4.6,2.4v-6.8l-4.6,1.5c-.1-.2-.3-.3-.5-.5l1.9-5.9h-6.7l1.9,5.9c-.2.1-.3.3-.5.5l-4.6-1.5v6.8l4.6-2.4c.1.2.3.3.5.5l-2.6,8c-.9,2.8,1.2,5.7,4.1,5.7h0c3,0,5.1-2.9,4.1-5.7l-2.6-8ZM37,37.9s-3.4,3.8-4.1,6.1c2.2,0,4.2-.5,6.4-2.8l-.7,8.5c-2-2.8-4.4-4.1-5.7-3.8.1,3.1.5,6.7,5.8,7.2,3.7.3,6.7-1.5,7-3.8.4-2.6-2-4.3-3.7-1.6-1.4-4.5,2.4-6.1,4.9-3.2-1.9-4.5-1.8-7.7,2.4-10.9,3,4,2.6,7.3-1.2,11.1,2.4-1.3,6.2,0,4,4.6-1.2-2.8-3.7-2.2-4.2.2-.3,1.7.7,3.7,3,4.2,1.9.3,4.7-.9,7-5.9-1.3,0-2.4.7-3.9,1.7l2.4-8c.6,2.3,1.4,3.7,2.2,4.5.6-1.6.5-2.8,0-5.3l5,1.8c-2.6,3.6-5.2,8.7-7.3,17.5-7.4-1.1-15.7-1.7-24.5-1.7h0c-8.8,0-17.1.6-24.5,1.7-2.1-8.9-4.7-13.9-7.3-17.5l5-1.8c-.5,2.5-.6,3.7,0,5.3.8-.8,1.6-2.3,2.2-4.5l2.4,8c-1.5-1-2.6-1.7-3.9-1.7,2.3,5,5.2,6.2,7,5.9,2.3-.4,3.3-2.4,3-4.2-.5-2.4-3-3.1-4.2-.2-2.2-4.6,1.6-6,4-4.6-3.7-3.7-4.2-7.1-1.2-11.1,4.2,3.2,4.3,6.4,2.4,10.9,2.5-2.8,6.3-1.3,4.9,3.2-1.8-2.7-4.1-1-3.7,1.6.3,2.3,3.3,4.1,7,3.8,5.4-.5,5.7-4.2,5.8-7.2-1.3-.2-3.7,1-5.7,3.8l-.7-8.5c2.2,2.3,4.2,2.7,6.4,2.8-.7-2.3-4.1-6.1-4.1-6.1h10.6,0Z"></path>
+                </g>
+                <circle class="govuk-logo-dot" cx="226" cy="36" r="7.3"></circle>
+                <path d="M93.94 41.25c.4 1.81 1.2 3.21 2.21 4.62 1 1.4 2.21 2.41 3.61 3.21s3.21 1.2 5.22 1.2 3.61-.4 4.82-1c1.4-.6 2.41-1.4 3.21-2.41.8-1 1.4-2.01 1.61-3.01s.4-2.01.4-3.01v.14h-10.86v-7.02h20.07v24.08h-8.03v-5.56c-.6.8-1.38 1.61-2.19 2.41-.8.8-1.81 1.2-2.81 1.81-1 .4-2.21.8-3.41 1.2s-2.41.4-3.81.4a18.56 18.56 0 0 1-14.65-6.63c-1.6-2.01-3.01-4.41-3.81-7.02s-1.4-5.62-1.4-8.83.4-6.02 1.4-8.83a20.45 20.45 0 0 1 19.46-13.65c3.21 0 4.01.2 5.82.8 1.81.4 3.61 1.2 5.02 2.01 1.61.8 2.81 2.01 4.01 3.21s2.21 2.61 2.81 4.21l-7.63 4.41c-.4-1-1-1.81-1.61-2.61-.6-.8-1.4-1.4-2.21-2.01-.8-.6-1.81-1-2.81-1.4-1-.4-2.21-.4-3.61-.4-2.01 0-3.81.4-5.22 1.2-1.4.8-2.61 1.81-3.61 3.21s-1.61 2.81-2.21 4.62c-.4 1.81-.6 3.71-.6 5.42s.8 5.22.8 5.22Zm57.8-27.9c3.21 0 6.22.6 8.63 1.81 2.41 1.2 4.82 2.81 6.62 4.82S170.2 24.39 171 27s1.4 5.62 1.4 8.83-.4 6.02-1.4 8.83-2.41 5.02-4.01 7.02-4.01 3.61-6.62 4.82-5.42 1.81-8.63 1.81-6.22-.6-8.63-1.81-4.82-2.81-6.42-4.82-3.21-4.41-4.01-7.02-1.4-5.62-1.4-8.83.4-6.02 1.4-8.83 2.41-5.02 4.01-7.02 4.01-3.61 6.42-4.82 5.42-1.81 8.63-1.81Zm0 36.73c1.81 0 3.61-.4 5.02-1s2.61-1.81 3.61-3.01 1.81-2.81 2.21-4.41c.4-1.81.8-3.61.8-5.62 0-2.21-.2-4.21-.8-6.02s-1.2-3.21-2.21-4.62c-1-1.2-2.21-2.21-3.61-3.01s-3.21-1-5.02-1-3.61.4-5.02 1c-1.4.8-2.61 1.81-3.61 3.01s-1.81 2.81-2.21 4.62c-.4 1.81-.8 3.61-.8 5.62 0 2.41.2 4.21.8 6.02.4 1.81 1.2 3.21 2.21 4.41s2.21 2.21 3.61 3.01c1.4.8 3.21 1 5.02 1Zm36.32 7.96-12.24-44.15h9.83l8.43 32.77h.4l8.23-32.77h9.83L200.3 58.04h-12.24Zm74.14-7.96c2.18 0 3.51-.6 3.51-.6 1.2-.6 2.01-1 2.81-1.81s1.4-1.81 1.81-2.81a13 13 0 0 0 .8-4.01V13.9h8.63v28.15c0 2.41-.4 4.62-1.4 6.62-.8 2.01-2.21 3.61-3.61 5.02s-3.41 2.41-5.62 3.21-4.62 1.2-7.02 1.2-5.02-.4-7.02-1.2c-2.21-.8-4.01-1.81-5.62-3.21s-2.81-3.01-3.61-5.02-1.4-4.21-1.4-6.62V13.9h8.63v26.95c0 1.61.2 3.01.8 4.01.4 1.2 1.2 2.21 2.01 2.81.8.8 1.81 1.4 2.81 1.81 0 0 1.34.6 3.51.6Zm34.22-36.18v18.92l15.65-18.92h10.82l-15.03 17.32 16.03 26.83h-10.21l-11.44-20.21-5.62 6.22v13.99h-8.83V13.9"></path>
+            </svg>
+        <span class="govuk-header__product-name">
+          Content and publishing guidance
+        </span>
+      </a>
+    </div>
+    <app-search class="app-search govuk-!-display-none-print" index="/search.json" label="Search guidance"><a class="app-search__link" href="/sitemap">Sitemap</a></app-search>
+
+  </div>
+</div>
+
+  
+
+  <div class="govuk-service-navigation app-service-navigation" data-module="govuk-service-navigation">
+      <div class="govuk-width-container">
+
+    <div class="govuk-service-navigation__container">
+      
+
+      
+        <nav aria-label="Menu" class="govuk-service-navigation__wrapper">
+          <button type="button" class="govuk-service-navigation__toggle govuk-js-service-navigation-toggle" aria-controls="navigation" hidden="" aria-hidden="true">
+            Menu
+          </button>
+
+          <ul class="govuk-service-navigation__list" id="navigation">
+
+            
+              
+              <li class="govuk-service-navigation__item govuk-service-navigation__item--active">
+                  <a class="govuk-service-navigation__link" href="/writing-to-gov-uk-standards" aria-current="true">
+                                    
+                  <strong class="govuk-service-navigation__active-fallback">Writing standards</strong>
+
+                  </a>
+              </li>
+
+              
+              <li class="govuk-service-navigation__item">
+                  <a class="govuk-service-navigation__link" href="/publish-update-retire-content">
+                                    
+Publishing content
+                  </a>
+              </li>
+
+              
+              <li class="govuk-service-navigation__item">
+                  <a class="govuk-service-navigation__link" href="/formatting-content">
+                                    
+Formatting content
+                  </a>
+              </li>
+
+              
+              <li class="govuk-service-navigation__item">
+                  <a class="govuk-service-navigation__link" href="/accounts-support">
+                                    
+Accounts and support
+                  </a>
+              </li>
+
+              
+              <li class="govuk-service-navigation__item">
+                  <a class="govuk-service-navigation__link" href="/publishing-national-events">
+                                    
+National events
+                  </a>
+              </li>
+
+            </ul>
+        </nav>
+    </div>
+
+    </div>
+
+  </div>
+
+
+    
+
+  </div>
+
+        </header>
+      <div class="govuk-width-container">
+<div class="govuk-phase-banner">
+      <p class="govuk-phase-banner__content">
+        <strong class="govuk-tag govuk-phase-banner__content__tag">
+          Beta
+        </strong>
+        <span class="govuk-phase-banner__text">
+        Help improve the content and publishing guidance. <a href="https://surveys.publishing.service.gov.uk/s/give-feedback-content-publishing-guidance?current_page=/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/" class="govuk-link" rel="noreferrer noopener" target="_blank">Give your feedback (opens in new tab)</a>.
+        </span>
+      </p>
+    </div>
+  <nav class="govuk-breadcrumbs govuk-!-display-none-print" aria-label="Breadcrumb">
+  <ol class="govuk-breadcrumbs__list">
+    <li class="govuk-breadcrumbs__list-item">
+      <a class="govuk-breadcrumbs__link" href="/">Home</a>
+    </li>
+    <li class="govuk-breadcrumbs__list-item">
+      <a class="govuk-breadcrumbs__link" href="/writing-to-gov-uk-standards/">Writing to GOV.UK standards</a>
+    </li>
+    <li class="govuk-breadcrumbs__list-item">
+      <a class="govuk-breadcrumbs__link" href="/writing-to-gov-uk-standards/plan-manage-content/">Plan and manage content</a>
+    </li>
+  </ol>
+</nav>
+
+        <main class="govuk-main-wrapper" id="main-content">
+  <div class="govuk-grid-row">
+<div class="govuk-grid-column-one-quarter-from-desktop">
+  <a href="#content" class="govuk-skip-link" data-module="govuk-skip-link" data-govuk-skip-link-init="">Skip past section navigation</a>
+      <nav class="x-govuk-sub-navigation" aria-labelledby="sub-navigation-heading">
+  <h2 class="govuk-visually-hidden" id="sub-navigation-heading">Pages in this section</h2>
+  <ul class="x-govuk-sub-navigation__section">
+    <li class="x-govuk-sub-navigation__section-item x-govuk-sub-navigation__section-item--current">
+      <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/plan-manage-content/">Plan and manage content</a>
+      <ul class="x-govuk-sub-navigation__section x-govuk-sub-navigation__section--nested">
+        <li class="x-govuk-sub-navigation__section-item">
+          <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/plan-manage-content/understand-content-design/">Understand content design</a>
+        </li>
+        <li class="x-govuk-sub-navigation__section-item">
+          <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/" aria-current="true">Identify user needs</a>
+        </li>
+        <li class="x-govuk-sub-navigation__section-item">
+          <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/plan-manage-content/plan-new-govuk-content/">Plan new GOV.UK content</a>
+        </li>
+        <li class="x-govuk-sub-navigation__section-item">
+          <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/plan-manage-content/manage-existing-govuk-content/">Manage existing GOV.UK content</a>
+        </li>
+        <li class="x-govuk-sub-navigation__section-item">
+          <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/plan-manage-content/understand-accessibility/">Understand accessibility</a>
+        </li>
+        <li class="x-govuk-sub-navigation__section-item">
+          <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/plan-manage-content/follow-url-standards/">Follow URL standards</a>
+        </li>
+        <li class="x-govuk-sub-navigation__section-item">
+          <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/plan-manage-content/consider-translations/">Consider translations</a>
+        </li>
+        <li class="x-govuk-sub-navigation__section-item">
+          <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/plan-manage-content/organise-group-govuk-content/">Organise and group GOV.UK content</a>
+        </li>
+        <li class="x-govuk-sub-navigation__section-item">
+          <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/plan-manage-content/retire-content/">Retire outdated content</a>
+        </li>
+      </ul>
+    </li>
+    <li class="x-govuk-sub-navigation__section-item">
+      <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/help-users-prepare-change/">Help users prepare for change</a>
+    </li>
+    <li class="x-govuk-sub-navigation__section-item">
+      <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/find-tools-resources/">Find tools and resources for analysing content</a>
+    </li>
+    <li class="x-govuk-sub-navigation__section-item">
+      <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/style-guides/">Style guides</a>
+    </li>
+    <li class="x-govuk-sub-navigation__section-item">
+      <a class="x-govuk-sub-navigation__link" href="/writing-to-gov-uk-standards/tone-of-voice/">Tone of voice</a>
+    </li>
+  </ul>
+</nav>
+
+    </div><div class="govuk-grid-column-three-quarters-from-desktop" id="content">
+  <header class="doc-header">
+    <span class="govuk-caption-xl">
+        Plan and manage content
+    </span>
+    <h1 class="doc-header__title govuk-heading-xl">
+      Identify user needs
+    </h1>
+  </header>
+
+      <div class="app-prose-scope"><p class="govuk-body">User needs are the needs that our users have when they come to GOV.UK. People visit GOV.UK to help them fulfil a certain task, like apply for a driving licence or find out how to vote.</p>
+<p class="govuk-body">Every piece of published content should meet a valid user need.</p>
+<p class="govuk-body">Writing good user needs means we can create content to help our users do the things they need to.</p>
+<h2 id="find-out-your-users-needs" tabindex="-1" class="govuk-heading-l">Find out your users’ needs</h2>
+<p class="govuk-body">Content designers are not user researchers. As users and their needs become more complex, you will ideally work with user researchers to learn about your users and their needs. However, there are things you can do yourself to learn about your users’ needs.</p>
+<p class="govuk-body">Find out what you can about:</p>
+<ul class="govuk-list govuk-list--bullet">
+<li>who your likely users are and what they’re trying to do</li>
+<li>how they currently do it (for example, what services or channels they use)</li>
+<li>the problems or frustrations they experience</li>
+<li>what users need from your content</li>
+</ul>
+<p class="govuk-body">Do this by reviewing existing evidence such as:</p>
+<ul class="govuk-list govuk-list--bullet">
+<li>analytics on content about the same subject</li>
+<li>call centre data</li>
+<li>previous research reports</li>
+<li>data from organisations such as Citizens Advice</li>
+</ul>
+<p class="govuk-body">There are other <a href="/writing-to-gov-uk-standards/find-tools-resources/" class="govuk-link">data and analytics tools you can use to support your content design</a>.</p>
+<p class="govuk-body">If you feel like you cannot learn enough from your users this way, try to work with user researchers or performance analysts to go further.</p>
+<h2 id="write-a-user-need" tabindex="-1" class="govuk-heading-l">Write a user need</h2>
+<p class="govuk-body">All GOV.UK user needs follow the same template, with 3 parts.</p>
+<p class="govuk-body">As a… [who is the user?]</p>
+<p class="govuk-body">I need to… [what does the user want to do?]</p>
+<p class="govuk-body">So that… [why does the user want to do this?]</p>
+<p class="govuk-body">They’re written from the user’s perspective and in language that a user would recognise and use themselves. The next sections look at each of these 3 parts in more detail.</p>
+<h3 id="defining-the-user" tabindex="-1" class="govuk-heading-m">Defining the user</h3>
+<p class="govuk-body">Do not begin the user need with ‘as a user.’ Most government policies and legislation are aimed at a clearly defined group. You should know who the user is, and define them in relationship to what they’re trying to do.</p>
+<p class="govuk-body">A user does not have to be just one person. It can mean a broad group of people, if their relationship to the need is the same.</p>
+<p class="govuk-body">For example, someone applying for a child’s passport could be a parent, or ‘someone with parental responsibility.’ This could be a grandparent, foster carer or legal guardian. You would not need to write a separate need for each one if the need is the same. If there are different needs for each user group, they would each need their own user need.</p>
+<p class="govuk-body">Other user groups can be more vague, but are still defined as more than just a ‘user’, such as:</p>
+<ul class="govuk-list govuk-list--bullet">
+<li>a business</li>
+<li>a person who has reached state pension age</li>
+<li>an exporter</li>
+<li>a company</li>
+<li>a teacher</li>
+<li>someone who wants to work in the UK</li>
+<li>someone who wants to settle</li>
+<li>a vehicle owner</li>
+</ul>
+<h3 id="what-the-user-wants-to-do-and-why" tabindex="-1" class="govuk-heading-m">What the user wants to do and why</h3>
+<p class="govuk-body">User needs and GOV.UK content must be based on actions or tasks.</p>
+<p class="govuk-body">Active user needs are things like:</p>
+<ul class="govuk-list govuk-list--bullet">
+<li>applying</li>
+<li>appealing</li>
+<li>paying for</li>
+<li>submitting</li>
+<li>sending a tax return</li>
+<li>changing an address</li>
+<li>claiming</li>
+<li>requesting</li>
+<li>challenging</li>
+</ul>
+<p class="govuk-body">Be wary of using:</p>
+<ul class="govuk-list govuk-list--bullet">
+<li>understand</li>
+<li>know</li>
+<li>be aware of</li>
+<li>using (as in a tool or service)</li>
+</ul>
+<p class="govuk-body">You should only use ‘understand,’ or ‘be aware of’ if the user needs to know it to fulfil a certain task which you can explain in the ‘So that I…’ part of the user need. If the user does not need to take an action as a result of what they’re understanding, it’s not a valid user need.</p>
+<h4 id="good-example" tabindex="-1" class="govuk-heading-s">Good example</h4>
+<p class="govuk-body">As a carer,</p>
+<p class="govuk-body">I need to get financial help,</p>
+<p class="govuk-body">So that I can carry on looking after the person I care for.</p>
+<p class="govuk-body">This is a valid user need because it does not suggest a specific solution. You might need to produce a combination of features and content to make sure the user need is met.</p>
+<h4 id="bad-example" tabindex="-1" class="govuk-heading-s">Bad example</h4>
+<p class="govuk-body">As a carer,</p>
+<p class="govuk-body">I need to use a benefits calculator,</p>
+<p class="govuk-body">So that I can find out if I can get Carer’s Allowance.</p>
+<p class="govuk-body">This is not a valid user need because it creates a ‘need’ to justify existing content, and suggests a specific solution that may or may not be right.</p>
+<p class="govuk-body">Assumptions we make when designing a piece of content or service can often be wrong. We need to find the best solution to meet each user need.</p>
+<h2 id="write-acceptance-criteria" tabindex="-1" class="govuk-heading-l">Write acceptance criteria</h2>
+<p class="govuk-body">Acceptance criteria can help define a user need by listing what must be done for the need to be met.</p>
+<p class="govuk-body">For example, from the ‘good example’ used above, the acceptance criteria could be when the user:</p>
+<ul class="govuk-list govuk-list--bullet">
+<li>understands what Carer’s Allowance is</li>
+<li>understands if they’re eligible</li>
+<li>can apply for Carer’s Allowance</li>
+<li>understands how much they are entitled to</li>
+</ul>
+<h2 id="record-user-needs" tabindex="-1" class="govuk-heading-l">Record user needs</h2>
+<p class="govuk-body">You should record and store any user needs for content you create. You may find it helpful to keep information about:</p>
+<ul class="govuk-list govuk-list--bullet">
+<li>when the user need is met (acceptance criteria)</li>
+<li>any supporting evidence for the need</li>
+<li>why the need is in <a href="https://www.gov.uk/government/publications/govuk-proposition/govuk-proposition" class="govuk-link">proposition for GOV.UK</a></li>
+</ul>
+<p class="govuk-body">The primary publishing organisation (the organisation responsible for owning, publishing and maintaining the content) should maintain a record of user needs and content meeting that need.</p>
+<p class="govuk-body">You can maintain a list of user needs by using:</p>
+<ul class="govuk-list govuk-list--bullet">
+<li>a spreadsheet</li>
+<li>an online database tool (following your organisation’s policy on online tools)</li>
+</ul>
+</div>
+
+<div class="share-links govuk-!-display-none-print" dir="ltr" title="Share this page">
+<h2 class="govuk-heading-s">Share this page</h2>
+    <p class="govuk-body-s">
+      The following links open in a new tab
+    </p>
+    <ul class="share-links__list">
+        <li class="share-links__list-item">
+          <a target="_blank" rel="noopener noreferrer external" class="govuk-link govuk-link--no-underline share-links__link" href="mailto:?body=https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/">
+            <span class="share-links__link-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 73.84 73.84" aria-hidden="true" focusable="false" width="0" height="0" class="share-links__svg">
+                  <path fill="currentColor" d="M36.92,0A36.92,36.92,0,1,0,73.84,36.92,36.92,36.92,0,0,0,36.92,0ZM58.37,21,36.92,39.45,15.47,21ZM11.65,23.66,26.27,36.23,11.65,49.9ZM15.1,52.83,29.7,39.18l7.22,6.21,7.22-6.21,14.6,13.65ZM62.19,49.9,47.57,36.23,62.19,23.66Z"></path>
+                </svg>            </span><span class="share-links__label">          <span class="govuk-visually-hidden">
+              Share by
+          </span>
+          Email
+          <span class="govuk-visually-hidden">
+            (opens in new tab)
+          </span>
+</span></a>
+        </li>
+        <li class="share-links__list-item">
+          <a target="_blank" rel="noopener noreferrer external" class="govuk-link govuk-link--no-underline share-links__link" href="https://teams.microsoft.com/share?href=https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/plan-manage-content/identify-user-needs/">
+            <span class="share-links__link-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 73.84 73.84" aria-hidden="true" focusable="false" width="0" height="0" class="share-links__svg">
+                  <path fill="currentColor" d="M36.92,0A36.92,36.92,0,1,0,73.84,36.92,36.92,36.92,0,0,0,36.92,0ZM56.3,48.27a1.42,1.42,0,0,1-1.42,1.42h-19v9.18l-9.18-9.18H19a1.43,1.43,0,0,1-1.43-1.43V20.52A1.43,1.43,0,0,1,19,19.09H54.88a1.43,1.43,0,0,1,1.42,1.42Z"></path>
+                </svg>            </span><span class="share-links__label">          <span class="govuk-visually-hidden">
+              Share on
+          </span>
+          Microsoft Teams
+          <span class="govuk-visually-hidden">
+            (opens in new tab)
+          </span>
+</span></a>
+        </li>
+    </ul>
+</div>
+    </div>
+  </div>
+        </main>
+      </div>
+
+    
+
+        <footer class="govuk-template__footer">
+            <div class="govuk-footer app-footer " role="contentinfo">
+  <div class="govuk-width-container ">
+
+  <svg focusable="false" role="presentation" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 60" height="30" width="32" fill="currentcolor" class="govuk-footer__crown">    <g>
+        <circle cx="20" cy="17.6" r="3.7"></circle>
+        <circle cx="10.2" cy="23.5" r="3.7"></circle>
+        <circle cx="3.7" cy="33.2" r="3.7"></circle>
+        <circle cx="31.7" cy="30.6" r="3.7"></circle>
+        <circle cx="43.3" cy="17.6" r="3.7"></circle>
+        <circle cx="53.2" cy="23.5" r="3.7"></circle>
+        <circle cx="59.7" cy="33.2" r="3.7"></circle>
+        <circle cx="31.7" cy="30.6" r="3.7"></circle>
+        <path d="M33.1,9.8c.2-.1.3-.3.5-.5l4.6,2.4v-6.8l-4.6,1.5c-.1-.2-.3-.3-.5-.5l1.9-5.9h-6.7l1.9,5.9c-.2.1-.3.3-.5.5l-4.6-1.5v6.8l4.6-2.4c.1.2.3.3.5.5l-2.6,8c-.9,2.8,1.2,5.7,4.1,5.7h0c3,0,5.1-2.9,4.1-5.7l-2.6-8ZM37,37.9s-3.4,3.8-4.1,6.1c2.2,0,4.2-.5,6.4-2.8l-.7,8.5c-2-2.8-4.4-4.1-5.7-3.8.1,3.1.5,6.7,5.8,7.2,3.7.3,6.7-1.5,7-3.8.4-2.6-2-4.3-3.7-1.6-1.4-4.5,2.4-6.1,4.9-3.2-1.9-4.5-1.8-7.7,2.4-10.9,3,4,2.6,7.3-1.2,11.1,2.4-1.3,6.2,0,4,4.6-1.2-2.8-3.7-2.2-4.2.2-.3,1.7.7,3.7,3,4.2,1.9.3,4.7-.9,7-5.9-1.3,0-2.4.7-3.9,1.7l2.4-8c.6,2.3,1.4,3.7,2.2,4.5.6-1.6.5-2.8,0-5.3l5,1.8c-2.6,3.6-5.2,8.7-7.3,17.5-7.4-1.1-15.7-1.7-24.5-1.7h0c-8.8,0-17.1.6-24.5,1.7-2.1-8.9-4.7-13.9-7.3-17.5l5-1.8c-.5,2.5-.6,3.7,0,5.3.8-.8,1.6-2.3,2.2-4.5l2.4,8c-1.5-1-2.6-1.7-3.9-1.7,2.3,5,5.2,6.2,7,5.9,2.3-.4,3.3-2.4,3-4.2-.5-2.4-3-3.1-4.2-.2-2.2-4.6,1.6-6,4-4.6-3.7-3.7-4.2-7.1-1.2-11.1,4.2,3.2,4.3,6.4,2.4,10.9,2.5-2.8,6.3-1.3,4.9,3.2-1.8-2.7-4.1-1-3.7,1.6.3,2.3,3.3,4.1,7,3.8,5.4-.5,5.7-4.2,5.8-7.2-1.3-.2-3.7,1-5.7,3.8l-.7-8.5c2.2,2.3,4.2,2.7,6.4,2.8-.7-2.3-4.1-6.1-4.1-6.1h10.6,0Z"></path>
+      </g>
+  </svg>
+
+    <div class="govuk-footer__meta">
+      <div class="govuk-footer__meta-item govuk-footer__meta-item--grow">
+          <h2 class="govuk-visually-hidden">Support links</h2>
+            <ul class="govuk-footer__inline-list">
+                <li class="govuk-footer__inline-list-item">
+                  <a class="govuk-footer__link" href="/accessibility-statement">
+                    Accessibility statement
+                  </a>
+                </li>
+                <li class="govuk-footer__inline-list-item">
+                  <a class="govuk-footer__link" href="/sitemap">
+                    Sitemap
+                  </a>
+                </li>
+                <li class="govuk-footer__inline-list-item">
+                  <a class="govuk-footer__link" href="/cookies">
+                    Cookies
+                  </a>
+                </li>
+                <li class="govuk-footer__inline-list-item">
+                  <a class="govuk-footer__link" href="/privacy-notice">
+                    Privacy notice
+                  </a>
+                </li>
+                <li class="govuk-footer__inline-list-item">
+                  <a class="govuk-footer__link" href="/about-the-guidance">
+                    About the guidance
+                  </a>
+                </li>
+            </ul>
+            <div class="govuk-footer__meta-custom">
+              Built by the <a href="https://www.gov.uk/government/organisations/government-digital-service" class="govuk-footer__link">Government Digital Service</a>.
+            </div>
+<svg class="govuk-footer__licence-logo" aria-hidden="true" focusable="false" height="17" width="41" viewBox="0 0 483.2 195.7" xmlns="http://www.w3.org/2000/svg">
+  <path fill="currentColor" d="M421.5 142.8V.1l-50.7 32.3v161.1h112.4v-50.7zm-122.3-9.6A47.12 47.12 0 0 1 221 97.8c0-26 21.1-47.1 47.1-47.1 16.7 0 31.4 8.7 39.7 21.8l42.7-27.2A97.63 97.63 0 0 0 268.1 0c-36.5 0-68.3 20.1-85.1 49.7A98 98 0 0 0 97.8 0C43.9 0 0 43.9 0 97.8s43.9 97.8 97.8 97.8c36.5 0 68.3-20.1 85.1-49.7a97.76 97.76 0 0 0 149.6 25.4l19.4 22.2h3v-87.8h-80l24.3 27.5zM97.8 145c-26 0-47.1-21.1-47.1-47.1s21.1-47.1 47.1-47.1 47.2 21 47.2 47S123.8 145 97.8 145"></path>
+</svg>
+          <span class="govuk-footer__licence-description">
+            All content is available under the <a class="govuk-footer__link" href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" rel="license">Open Government Licence v3.0</a>, except where otherwise stated
+          </span>
+      </div><div class="govuk-footer__meta-item">            <a class="govuk-footer__link govuk-footer__copyright-logo" href="https://www.nationalarchives.gov.uk/information-management/re-using-public-sector-information/uk-government-licensing-framework/crown-copyright/">©&nbsp;Crown copyright</a>
+        </div>
+    </div>
+  </div>
+</div>
+
+
+        </footer>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NDQ4DC87" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+
+  <script type="module" src="/bundle/t1KMHMzSBV.js"></script>
+
+  </body>
+</html>

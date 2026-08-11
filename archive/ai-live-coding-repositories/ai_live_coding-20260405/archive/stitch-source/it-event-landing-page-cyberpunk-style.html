@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>THE NEON PROTOCOL | AI SEMINAR 2026</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Inter:wght@300;400;600;700&amp;family=Noto+Sans+JP:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #000000;
+            color: #e2e2e2;
+            font-family: 'Inter', 'Noto+Sans+JP', sans-serif;
+            overflow-x: hidden;
+        }
+        .glitch-text {
+            text-shadow: 2px 0 #ffabf3, -2px 0 #00fbfb;
+            position: relative;
+        }
+        .circuit-bg {
+            background-image: 
+                linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .neon-glow-pink {
+            box-shadow: 0 0 20px rgba(255, 0, 255, 0.4);
+        }
+        .neon-glow-white {
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+        }
+        .vertical-text {
+            writing-mode: vertical-rl;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-dim": "#131313",
+                      "on-primary": "#003737",
+                      "on-surface": "#e2e2e2",
+                      "error": "#ffb4ab",
+                      "on-error": "#690005",
+                      "inverse-surface": "#e2e2e2",
+                      "secondary-fixed-dim": "#ffabf3",
+                      "primary-container": "#00fbfb",
+                      "surface-tint": "#00dddd",
+                      "surface-container-lowest": "#0e0e0e",
+                      "tertiary-fixed-dim": "#cdcd00",
+                      "primary": "#ffffff",
+                      "error-container": "#93000a",
+                      "tertiary": "#ffffff",
+                      "on-secondary-fixed-variant": "#810081",
+                      "surface-container": "#1f1f1f",
+                      "on-secondary-fixed": "#380038",
+                      "on-tertiary-container": "#686800",
+                      "on-primary-container": "#007070",
+                      "outline-variant": "#3a4a49",
+                      "on-background": "#e2e2e2",
+                      "tertiary-fixed": "#eaea00",
+                      "on-tertiary": "#323200",
+                      "on-secondary": "#5b005b",
+                      "inverse-primary": "#006a6a",
+                      "primary-fixed-dim": "#00dddd",
+                      "on-tertiary-fixed": "#1d1d00",
+                      "outline": "#839493",
+                      "on-tertiary-fixed-variant": "#494900",
+                      "surface-container-highest": "#353535",
+                      "surface-bright": "#393939",
+                      "surface": "#131313",
+                      "secondary-container": "#fe00fe",
+                      "tertiary-container": "#eaea00",
+                      "inverse-on-surface": "#303030",
+                      "on-primary-fixed": "#002020",
+                      "on-error-container": "#ffdad6",
+                      "primary-fixed": "#00fbfb",
+                      "secondary-fixed": "#ffd7f5",
+                      "on-surface-variant": "#b9cac9",
+                      "secondary": "#ffabf3",
+                      "surface-variant": "#353535",
+                      "on-primary-fixed-variant": "#004f4f",
+                      "background": "#131313",
+                      "on-secondary-container": "#500050",
+                      "surface-container-low": "#1b1b1b",
+                      "surface-container-high": "#2a2a2a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0rem",
+                      "lg": "0rem",
+                      "xl": "0rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Space Grotesk", "Noto Sans JP"],
+                      "body": ["Inter", "Noto Sans JP"],
+                      "label": ["Space Grotesk"]
+              }
+            },
+          }
+        }
+    </script>
+</head>
+<body class="bg-black text-on-surface">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-black/60 backdrop-blur-xl border-b border-white/20 shadow-[0_0_20px_rgba(255,255,255,0.1)] flex justify-between items-center px-6 py-4">
+<div class="text-xl font-black italic text-white tracking-widest font-['Space_Grotesk'] uppercase">THE NEON PROTOCOL</div>
+<div class="hidden md:flex gap-8 font-['Space_Grotesk'] tracking-tighter uppercase items-center">
+<a class="text-white border-b-2 border-white pb-1" href="#">PROTOCOL</a>
+<a class="text-white/60 hover:text-white transition-colors" href="#">TIMELINE</a>
+<a class="text-white/60 hover:text-white transition-colors" href="#">GRID</a>
+<a class="text-white/60 hover:text-white transition-colors" href="#">ACCESS</a>
+</div>
+<button class="bg-primary text-black px-6 py-2 font-bold tracking-widest hover:bg-primary-container transition-all duration-300 uppercase">REGISTER</button>
+</nav>
+<main class="pt-20">
+<!-- Section 1: Hero Header -->
+<section class="relative min-h-[921px] flex flex-col items-center justify-center text-center px-6 overflow-hidden circuit-bg">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-black/40 to-black z-0"></div>
+<div class="relative z-10 w-full max-w-6xl">
+<div class="mb-4 inline-block bg-tertiary-fixed text-on-tertiary px-4 py-1 font-mono text-sm tracking-widest uppercase">
+                    SYSTEM BROADCAST // 2026.04.05
+                </div>
+<h1 class="text-5xl md:text-8xl font-black font-headline glitch-text mb-8 tracking-tighter leading-tight italic">
+                    AIに書かせるか、<br/>
+                    AIに取って代わられるか。
+                </h1>
+<div class="flex flex-col md:flex-row justify-center items-center gap-8 mt-12">
+<div class="flex items-center gap-4 border-l-4 border-secondary pl-6 text-left">
+<div>
+<p class="font-mono text-secondary text-sm tracking-widest uppercase">Location</p>
+<p class="text-xl font-bold font-headline">KANDAI Me RISE UMEDA</p>
+</div>
+</div>
+<div class="flex items-center gap-4 border-l-4 border-tertiary-fixed pl-6 text-left">
+<div>
+<p class="font-mono text-tertiary-fixed text-sm tracking-widest uppercase">Time-Sync</p>
+<p class="text-xl font-bold font-headline">14:00 - 18:00 JST</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Decorative Element -->
+<div class="absolute -right-20 top-1/4 opacity-10 hidden lg:block">
+<span class="vertical-text text-9xl font-black tracking-[0.5em] text-white">ネオンプロトコル</span>
+</div>
+</section>
+<!-- Section 2: Survive or Replaced -->
+<section class="py-24 px-6 bg-surface-container-lowest border-y border-white/5">
+<div class="max-w-4xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-7">
+<h2 class="text-tertiary-fixed font-mono text-xs tracking-[0.3em] uppercase mb-4 flex items-center gap-2">
+<span class="w-2 h-2 bg-error rounded-full animate-pulse"></span> THE CRUEL REALITY
+                        </h2>
+<h3 class="text-4xl md:text-5xl font-black font-headline mb-8 italic">残酷な現実。</h3>
+<p class="text-lg leading-relaxed text-on-surface/80 mb-6 font-body">
+                            2026年、AIは単なるツールから「決定者」へと進化した。我々の産業、創造性、そして雇用。すべての領域が再定義されている。
+                        </p>
+<p class="text-lg leading-relaxed text-on-surface/80 font-body">
+                            このセミナーは、AIを使いこなす側になるための最後の「アップグレード」だ。取り残されるか、あるいはシステムを支配するか。選択の余地はない。
+                        </p>
+</div>
+<div class="md:col-span-5 relative">
+<div class="aspect-square bg-surface-container-high p-1 border border-white/10 overflow-hidden">
+<img class="w-full h-full object-cover grayscale brightness-150 contrast-125" data-alt="abstract 3d visualization of complex glowing digital neural network or circuit connections in a dark tech environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTAOvFuEMAf5IBaF5cvpdjhPPs6xsfBR-c4Ei4Ie4YEmmhUo-UEs6s85HaVP3jVnFnLdO1G24D9rEiV4u46Hnwg0fsAboo_ZcSOXrBufqKv768Y_UhBOiqIeqQJ4wchWxEq9ew41V4Nef2VVJ2C9Rxoc30nW0iPrn_hq-t7oj0QUNX-aBf3xmb54oNqT2BfwIezb46xFtfjQWjMTfOu2OYBHNbw6FPZccgpaExZK8T9jz-CnHD73bX_bBE4rhXkv2rBwGXd6cyvSO7"/>
+</div>
+<div class="absolute -bottom-4 -left-4 bg-secondary text-black px-6 py-4 font-black font-headline text-2xl skew-x-[-12deg]">
+                            STATUS: CRITICAL
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Seminar Sessions -->
+<section class="py-24 px-6 bg-black">
+<div class="max-w-6xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-5xl font-black font-headline italic tracking-tighter uppercase">PROTOCOL MODULES</h2>
+<div class="w-24 h-1 bg-secondary mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Session Part 1 -->
+<div class="group relative bg-surface-container border border-secondary/30 hover:border-secondary transition-all duration-500 p-8">
+<div class="absolute top-0 left-0 w-12 h-12 border-t-2 border-l-2 border-secondary"></div>
+<div class="flex justify-between items-start mb-6">
+<span class="text-secondary font-mono text-4xl font-black">01</span>
+<span class="material-symbols-outlined text-secondary text-4xl">neurology</span>
+</div>
+<h4 class="text-2xl font-black font-headline mb-4 uppercase tracking-tight italic">AI COGNITION &amp; EXECUTION</h4>
+<p class="text-on-surface/70 mb-8 font-body">AIを単なる生成ツールとしてではなく、ビジネスエンジンの核心として組み込むための戦略的プロトコルを公開。</p>
+<div class="bg-black/40 p-4 border-l-2 border-secondary font-mono text-xs">
+<span class="text-secondary"># LOAD_MODULE: STRATEGY_A1</span><br/>
+<span class="text-white/40">// 60 minutes session duration</span>
+</div>
+</div>
+<!-- Session Part 2 -->
+<div class="group relative bg-surface-container border border-secondary/30 hover:border-secondary transition-all duration-500 p-8">
+<div class="absolute top-0 left-0 w-12 h-12 border-t-2 border-l-2 border-secondary"></div>
+<div class="flex justify-between items-start mb-6">
+<span class="text-secondary font-mono text-4xl font-black">02</span>
+<span class="material-symbols-outlined text-secondary text-4xl">terminal</span>
+</div>
+<h4 class="text-2xl font-black font-headline mb-4 uppercase tracking-tight italic">NEURAL NETWORKING PARTY</h4>
+<p class="text-on-surface/70 mb-8 font-body">業界の先駆者たちとのダイレクト・リンク。非公開情報の交換と、次世代プロジェクトのための共創ネットワークの構築。</p>
+<div class="bg-black/40 p-4 border-l-2 border-secondary font-mono text-xs">
+<span class="text-secondary"># LOAD_MODULE: NETWORK_B2</span><br/>
+<span class="text-white/40">// Unlimited networking sync</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Schedule -->
+<section class="py-24 px-6 bg-surface-container-low">
+<div class="max-w-4xl mx-auto">
+<div class="flex flex-col gap-1">
+<!-- Schedule Item 1 -->
+<div class="flex items-center gap-8 py-10 border-b border-white/10 group">
+<div class="font-mono text-4xl md:text-6xl font-black text-white group-hover:text-tertiary-fixed transition-colors">14:00</div>
+<div class="flex-grow">
+<h5 class="text-xl md:text-3xl font-black font-headline uppercase italic">AI Seminar: The New Frontier</h5>
+<p class="text-on-surface/60 font-mono text-xs tracking-widest mt-2 uppercase">Main Auditorium // Module Alpha</p>
+</div>
+<div class="hidden md:block">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">play_arrow</span>
+</div>
+</div>
+<!-- Schedule Item 2 -->
+<div class="flex items-center gap-8 py-10 border-b border-white/10 group">
+<div class="font-mono text-4xl md:text-6xl font-black text-white group-hover:text-tertiary-fixed transition-colors">16:00</div>
+<div class="flex-grow">
+<h5 class="text-xl md:text-3xl font-black font-headline uppercase italic">Neural Networking Party</h5>
+<p class="text-on-surface/60 font-mono text-xs tracking-widest mt-2 uppercase">Lounge Area // Data Sync</p>
+</div>
+<div class="hidden md:block">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">diversity_3</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Venue -->
+<section class="py-24 px-6 bg-black relative">
+<div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="order-2 md:order-1">
+<div class="aspect-video bg-surface-container relative border border-white/20">
+<img class="w-full h-full object-cover grayscale opacity-60" data-alt="abstract architectural shot of a modern glass skyscraper looking up from street level with sharp geometric shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACRPZhaPC0xF8W7A3Wlx2lvw1vbC1HPDSN4OYrHVQbi4UgZz3B_nJeQcw8mJ9GXaD_9MnbfP87m1mTn2tWU6AFJzsC9hAcNJm-HBRRyl5d-2yb7kxIB9e7Z_sRoSUb20wxXXV5tSh_X_WcbBFGniPDy96eH3N4PALndT4KdFFi49tpwfxubZF00OQww5di1VDsOni-oNckq6Cq9b7UW-3LkWgwkXdT1N3DEkRX9JNeG56r8eVt8RkHUK_LSOjp_yqMg5MUVe5Ab5Aq"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-secondary/20 to-transparent"></div>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<h2 class="text-tertiary-fixed font-mono text-xs tracking-[0.3em] uppercase mb-4">ACCESS PROTOCOL</h2>
+<h3 class="text-4xl md:text-5xl font-black font-headline italic mb-6">KANDAI Me RISE Umeda</h3>
+<p class="text-on-surface/80 mb-8 font-body">大阪府大阪市北区鶴野町1-5<br/>JR大阪駅、阪急梅田駅から徒歩圏内の最新型インテリジェント・ビル。</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 border border-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+</div>
+<a class="text-secondary font-mono tracking-widest hover:underline uppercase" href="#">Open Navigation Map</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Final CTA -->
+<section class="py-32 px-6 bg-black text-center relative overflow-hidden">
+<!-- Background Glow -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-secondary/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="relative z-10 max-w-3xl mx-auto">
+<h2 class="text-4xl md:text-6xl font-black font-headline mb-12 italic tracking-tighter">
+                    未来を書き換える準備は<br/>できているか？
+                </h2>
+<button class="bg-secondary text-black text-2xl font-black font-headline px-12 py-6 neon-glow-pink hover:scale-105 active:scale-95 transition-all duration-300 tracking-widest uppercase">
+                    EVENT REGISTRATION
+                </button>
+<div class="mt-8 font-mono text-xs text-secondary tracking-[0.4em] uppercase">
+                    LIMITED SLOTS // ACCESS LEVEL: ALPHA
+                </div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full border-t border-white/10 py-12 px-8 bg-black flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-zinc-400 font-bold font-['Space_Grotesk'] uppercase tracking-widest">THE NEON PROTOCOL</div>
+<div class="flex gap-10 font-mono text-[10px] tracking-[0.2em] uppercase">
+<a class="text-zinc-600 hover:text-yellow-400 transition-colors" href="#">ENCRYPTED_LOG</a>
+<a class="text-zinc-600 hover:text-yellow-400 transition-colors" href="#">SYSTEM_STATUS</a>
+<a class="text-zinc-600 hover:text-yellow-400 transition-colors" href="#">PRIVACY_CORE</a>
+</div>
+<div class="text-zinc-500 font-mono text-[10px] tracking-[0.2em] uppercase text-center md:text-right">
+            © 2024 NEON PROTOCOL IT SEMINAR // ALL RIGHTS RESERVED
+        </div>
+</footer>
+</body></html>
