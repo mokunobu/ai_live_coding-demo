@@ -56,6 +56,11 @@ git clone archive/git-history/ai_live_coding-test.bundle ai_live_coding-test
 
 未コミット状態を含む最新作業ファイルが必要な場合は、bundleからcloneした後、対応する保存先の内容を上書きする。
 
-## 元リポジトリの片付け条件
+## 元リポジトリの片付け結果
 
-ローカルの元リポジトリ3件は、今回の移行内容をこのリポジトリでcommit・pushした後に削除できる。GitHub上の元リポジトリは、統合先のpush完了後にアーカイブまたは削除する。GitHub側の操作は本記録の移行作業には含めない。
+2026-08-11に統合内容を `ai_live_coding-demo` の `main` へpushした後、次の片付けを実施した。
+
+- ローカルの元リポジトリ3件を `/Users/mokunobu/.Trash/` へ移動
+- GitHub上の元リポジトリ3件を読み取り専用のアーカイブ状態へ変更
+
+GitHubリポジトリは削除していない。必要な場合はアーカイブを解除できる。ローカルの元リポジトリはゴミ箱を空にするまで復元できる。
